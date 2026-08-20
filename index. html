@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CampusBot — AI Support Chatbot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="bg-glow"></div>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">🤖</span>
+    <span class="brand-name">Campus<em>Bot</em></span>
+  </div>
+  <span class="status-pill"><i class="dot"></i>Online</span>
+</header>
+
+<section class="hero">
+  <p class="eyebrow">● live · answers in real time</p>
+  <h1>Ask anything.<br><span>Get answers fast.</span></h1>
+  <p class="sub">Your always-on campus assistant — admissions, fees, hostel, bus routes, exams and more, answered instantly.</p>
+
+  <div class="pulse-line" aria-hidden="true">
+    <div class="pulse-track"></div>
+    <div class="pulse-node" style="left:8%"></div>
+    <div class="pulse-node" style="left:36%"></div>
+    <div class="pulse-node" style="left:64%"></div>
+    <div class="pulse-node" style="left:92%"></div>
+    <div class="pulse-dot"></div>
+  </div>
+</section>
+
+<main>
+  <div class="chat-shell">
+    <div class="chat-window" id="chatWindow">
+      <!-- messages injected here -->
+    </div>
+
+    <div class="quick-replies" id="quickReplies"></div>
+
+    <form id="chatForm" class="chat-input-row">
+      <input type="text" id="userInput" placeholder="Ask about admissions, fees, hostel, timings..." autocomplete="off">
+      <button type="submit" class="send-btn" aria-label="Send message">➤</button>
+    </form>
+  </div>
+</main>
+
+<footer class="foot">
+  <span>CampusBot · Retrieval-based chatbot, runs entirely in your browser · CodeAlpha Cloud Computing Internship</span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
